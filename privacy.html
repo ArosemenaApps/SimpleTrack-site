@@ -13,7 +13,7 @@
 <header>
   <h1>Privacy Policy</h1>
   <p class="lede">Simple Track — Calorie Log</p>
-  <p class="muted">Effective 23 November 2026</p>
+  <p class="muted">Effective 1 December 2026</p>
   <nav><a href="index.html">Home</a><a href="support.html">Support</a></nav>
 </header>
 
@@ -79,7 +79,10 @@ database run by a non-profit — what that product is. That request contains the
 and nothing else: no name, no account, no identifier, no history. The app identifies
 itself by name and version, as Open Food Facts asks every app to do. Open Food Facts
 receives your IP address, as any website does, and handles it under
-<a href="https://world.openfoodfacts.org/privacy">its own privacy policy</a>.</p>
+<a href="https://world.openfoodfacts.org/privacy">its own privacy policy</a>, which says it
+keeps server logs, including IP addresses, for security and statistics. Because Open Food
+Facts may keep the barcodes and words you look up, Simple Track's App Store privacy label
+lists them as Search History, not linked to you and used only to make the app work.</p>
 <p>Results are saved on your phone so the same product is not looked up twice.</p>
 
 <h3>Searching by name</h3>
@@ -222,10 +225,27 @@ the one image you picked — Simple Track never asks for access to your photo li
 <p>Where this feature is offered on iPhones with Apple Intelligence, you can photograph a
 meal, describe it in a few words, or both, to get suggested foods. The photo and your
 words are read by Apple's on-device model, on your iPhone. Simple Track does not use
-Apple's Private Cloud Compute or any other online service for this, so neither leaves
-your iPhone. The photo is shrunk, its location and other metadata removed, read once,
+Apple's Private Cloud Compute or any other online service for this, so the photo and your
+description never leave your iPhone. The photo is shrunk, its location and other metadata removed, read once,
 and released. It is never saved and never included in a meal you share. Nothing is
 logged until you check the suggestions and tap <strong>Log</strong>.</p>
+<p>To fill in nutrition for the foods the model suggests, the app first looks in its
+built-in database and your own foods. If <strong>Search Open Food Facts</strong> is on,
+it may also search Open Food Facts for a suggested food's name (for example
+&ldquo;cheddar cheese&rdquo;), exactly as a typed search would. Only that food name is sent,
+never the photo or your description.</p>
+<p>AI Meal Log (Beta) is part of Simple Track Plus and depends on Apple Intelligence being
+available: a supported iPhone, iOS 27 or later, Apple Intelligence turned on, and a country
+or region and language where Apple offers it. The app asks Apple's system whether the
+on-device model is available and does not look up your location. Where it is not
+available, both photo and description modes are unavailable, and every other Free and
+Plus feature works normally.</p>
+
+<h3>Simple Sip</h3>
+<p>If you also use Simple Sip, the two apps can optionally pass linked drinks and their
+nutrition to each other. This happens on your iPhone, through storage the two apps share
+on the device; nothing is sent to us or to any server. It is off until you turn it on in
+both apps, and you can turn it off at any time.</p>
 
 <h2>Backups and sharing files</h2>
 
